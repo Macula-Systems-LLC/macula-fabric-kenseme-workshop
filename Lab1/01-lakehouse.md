@@ -55,7 +55,7 @@ When you create a lakehouse and define tables in it, Fabric automatically create
 
     ```sql
     SELECT Item, SUM(Quantity * UnitPrice) AS Revenue
-    FROM sales
+    FROM dbo.sales
     GROUP BY Item
     ORDER BY Revenue DESC;
     ```

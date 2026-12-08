@@ -98,7 +98,8 @@ Kenseme can now see your workspace, and only that one.
 
 A business person wrote the process document you use here. It says what a customer is, what a product is, how an order is made of sales lines, and which channel an order comes in through. No data engineer wrote it, and it does not mention any table.
 
-1. In Kenseme, open **Data Context** > **Ontologies** and select **Add Ontology**.
+1. In Kenseme, open **Business Context** > **Processes** and select **Upload Document**. Give it a name **Adventure Works Process Document**, select the document and click **Upload**.
+1. Next, open **Data Context** > **Ontologies** and select **Add Ontology**.
 1. Enter these values, then select **Next**:
     - **Name**: `Adventure Works Online Sales` followed by your initials, for example `Adventure Works Online Sales - AB`
     - **Namespace**: `OnlineSales`

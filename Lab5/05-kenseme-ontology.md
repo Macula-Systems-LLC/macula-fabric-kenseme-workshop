@@ -44,13 +44,55 @@ Kenseme binds the ontology to the **AdventureWorksGold** lakehouse that you buil
 1. Make sure no notebook sessions are still running. Select **Run** > **Stop session** in any open notebook.
 1. In your workspace, create a folder for the objects Kenseme will create. Select **New folder** and name it `Kenseme - AW Online Sales`.
 
-## Part B: Connect Kenseme to your workspace (about 10 minutes)
+## Part B: Connect Kenseme to your workspace (15 minutes)
 
-Before the session, your facilitator added your email address to Kenseme and sent you an invitation.
+Kenseme reaches your workspace through a **service principal**: an app identity in your Entra tenant, with its own
+secret. You create it, give it access to your workspace only, and save it in Kenseme.
 
-[[PLACEHOLDER B: Add the exact steps to sign in to Kenseme and connect it to your Fabric workspace. Include the Kenseme web address, the organization name, how to accept the invitation, and how to give Kenseme access to your workspace.]]
+### B1. Create the service principal
 
-When this part is done, you can sign in to Kenseme and you can choose your workspace in Part E.
+1. Go to **https://portal.azure.com** and sign in with the account you use for Fabric.
+2. Search for **Microsoft Entra ID** › open it › **App registrations** › **New registration**.
+3. **Name:** `kenseme-workshop-<your initials>`. Leave **Supported account types** on the single-tenant option
+   (*Single tenant only - <your organization>*; older portals: *Accounts in this organizational directory only*).
+   **Register**.
+4. On the app's **Overview**, copy the **Application (client) ID** and the **Directory (tenant) ID** into a
+   temporary text file.
+5. **Certificates & secrets** › **Client secrets** › **New client secret** › Description `Workshop`, keep the expiry ›
+   **Add**. Copy the secret's **Value** (not the *Secret ID*) into the same file **now**: the portal shows it only once.
+
+### B2. Give it access to your workspace
+
+1. In Fabric, open your workspace › **Manage access** (top right) › **Add people or groups**.
+2. Search for `kenseme-workshop-<your initials>`, pick it, choose the role **Member** › **Add**.
+   ✅ It's listed with the role Member.
+
+### B3. Sign in to Kenseme and save the credential
+
+1. Go to **https://demo509.maculablaze.com** and sign in with the email you gave your facilitator.
+2. Check the organization name in the header (top right): it must be **your** organization. If not, click it and
+   pick yours.
+3. **Settings** › **Organization Settings** › tab **Connections** › on the **Fabric credentials** card, open it ›
+   **Add Credential**:
+   - **Display Name:** `Fabric <your initials>`
+   - **Auth Mode:** `ClientSecret`
+   - **Tenant Id (GUID):** the Directory (tenant) ID
+   - **Client Id (GUID):** the Application (client) ID
+   - **Client Secret:** the secret Value
+
+   Click into each field before typing (Kenseme sometimes ignores the first click after a page loads). **Create**.
+4. On your credential's row, click **List Workspaces** (in the *Actions* column at the right end of the row; scroll
+   the table sideways if you don't see it). ✅ "Connection successful — found N workspaces", with your
+   workspace in the list.
+
+   If the list is empty or shows an error: a new secret can take a minute or two to work, so wait and try again. Still
+   failing? Check the service principal is a **Member** of the workspace (B2) and that the *Service principals can call
+   Fabric public APIs* setting covers you.
+5. **Delete the text file** with the secret.
+
+Kenseme can now see your workspace, and only that one.
+
+---
 
 ## Part C: Generate the ontology from a document (about 10 minutes)
 

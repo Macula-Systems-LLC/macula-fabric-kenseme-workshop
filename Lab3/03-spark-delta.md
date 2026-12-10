@@ -100,4 +100,4 @@ You explored raw data and found five problems. You then ran a notebook that fixe
 
 **Previous:** [Lab 2: Ingest data with a pipeline](../Lab2/02-ingest-pipeline.md)
 
-**Next:** [Lab 4: Build the gold layer](../Lab4/04-build-gold-layer.md)
+**Next:** [Lab 4: Build the gold layer](../Lab4/04-medallion-architecture.md)

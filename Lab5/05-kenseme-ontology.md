@@ -254,4 +254,4 @@ The step to take this week: pick one process you have already written down, and 
 
 **Previous:** [Lab 4: Build the gold layer](../Lab4/04-medallion-architecture.md)
 
-**Back to the workshop:** [README](../../README.md)
+**Back to the workshop:** [README](../README.md)

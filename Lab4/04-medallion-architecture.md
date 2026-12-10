@@ -127,6 +127,6 @@ Compare **Q1** (revenue by product category group and year) with the other quest
 
 You built a medallion architecture: raw files in bronze, clean tables in silver, and a star schema in gold with declared keys. Anyone can now answer a business question with one join. In Lab 5 you give this gold layer business meaning with an ontology.
 
-**Previous:** [Lab 3: Explore bronze and build silver](../Lab3/03-explore-bronze-build-silver.md)
+**Previous:** [Lab 3: Explore bronze and build silver](../Lab3/03-spark-delta.md)
 
 **Next:** [Lab 5: Give your data meaning with an ontology](../Lab5/05-kenseme-ontology.md)

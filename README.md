@@ -11,8 +11,8 @@ Please complete the setup below **before the session**. It takes about 15 minute
 | 9:00 to 9:15 | Welcome, agenda, setup check |
 | 9:15 to 9:45 | [Lab 1](Lab1/01-lakehouse.md): Land raw files in a lakehouse |
 | 9:45 to 10:15 | [Lab 2](Lab2/02-ingest-pipeline.md): Ingest data with a pipeline (bronze complete) |
-| 10:15 to 10:45 | [Lab 3](Lab3/03-explore-bronze-build-silver.md): Explore bronze and build silver |
-| 10:45 to 11:15 | [Lab 4](Lab4/04-build-gold-layer.md): Build the gold layer |
+| 10:15 to 10:45 | [Lab 3](Lab3/03-spark-delta.md): Explore bronze and build silver |
+| 10:45 to 11:15 | [Lab 4](Lab4/04-medallion-architecture.md): Build the gold layer |
 | 11:15 to 11:30 | Break |
 | 11:30 to 11:45 | Ontology 101: why AI needs business meaning |
 | 11:45 to 1:00 | [Lab 5](Lab5/05-kenseme-ontology.md): Give your data meaning with an ontology |

@@ -107,4 +107,4 @@ A pipeline can copy data from an external source into OneLake without any code a
 
 **Previous:** [Lab 1: Work with a Fabric lakehouse](../Lab1/01-lakehouse.md)
 
-**Next:** [Lab 3: Explore bronze and build silver](../Lab3/03-explore-bronze-build-silver.md)
+**Next:** [Lab 3: Explore bronze and build silver](../Lab3/03-spark-delta.md)

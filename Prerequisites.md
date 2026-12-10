@@ -53,7 +53,9 @@ Bring the file with the three values (tenant ID, client ID, secret) to the works
 
 ## Kenseme
 
-We will create a Kenseme organization for each of you, named `Workshop - <your initials>`. On the day, you will sign in at <https://demo509.maculablaze.com> with the email you send us.
+We will create a Kenseme organization for each of you, named `Workshop - <your initials>`. On the day, you will sign in at <https://demo509.maculablaze.com> with the email you send us. Please use the option "Continue with Microsoft" while signing in to Kenseme - 
+<img width="372" height="614" alt="image" src="https://github.com/user-attachments/assets/407dc3f1-7676-460d-8ca2-c229a31c5127" />
+
 
 ## If you can't use your own tenant
 

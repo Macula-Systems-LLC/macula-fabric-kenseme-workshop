@@ -69,11 +69,11 @@ If you get stuck on any step, reply to your registration email before the sessio
 
 | Lab | Topic | Approx. time | Lab guide | Files you need |
 | --- | --- | --- | --- | --- |
-| 1 | Land raw files in a lakehouse | 30 min | [01-lakehouse.md](Labs/Lab1/01-lakehouse.md) | `Labs/Lab1/Assets`: `sales.csv`, `products.csv`, and the `bronze` folder |
-| 2 | Ingest data with a pipeline | 30 min | [02-ingest-pipeline.md](Labs/Lab2/02-ingest-pipeline.md) | None (data comes from a URL). Backup file: `Labs/Lab2/Assets/orders.csv` |
-| 3 | Explore bronze and build silver | 30 min | [03-explore-bronze-build-silver.md](Labs/Lab3/03-explore-bronze-build-silver.md) | `Labs/Lab3/Assets`: notebooks 00 and 01 |
-| 4 | Build the gold layer | 30 min | [04-build-gold-layer.md](Labs/Lab4/04-build-gold-layer.md) | `Labs/Lab4/Assets`: notebooks 02 and 03, and `declare_keys_gold.sql` |
-| 5 | Give your data meaning with an ontology | 70 min | [05-kenseme-ontology.md](Labs/Lab5/05-kenseme-ontology.md) | `Labs/Lab5/Assets`: process document and generation instructions |
+| 1 | Land raw files in a lakehouse | 30 min | [01-lakehouse.md](Lab1/01-lakehouse.md) | `Labs/Lab1/Assets`: `sales.csv`, `products.csv`, and the `bronze` folder |
+| 2 | Ingest data with a pipeline | 30 min | [02-ingest-pipeline.md](Lab2/02-ingest-pipeline.md) | None (data comes from a URL). Backup file: `Labs/Lab2/Assets/orders.csv` |
+| 3 | Explore bronze and build silver | 30 min | [03-explore-bronze-build-silver.md](Lab3/03-spark-delta.md) | `Labs/Lab3/Assets`: notebooks 00 and 01 |
+| 4 | Build the gold layer | 30 min | [04-build-gold-layer.md](Lab4/04-medallion-architecture.md) | `Labs/Lab4/Assets`: notebooks 02 and 03, and `declare_keys_gold.sql` |
+| 5 | Give your data meaning with an ontology | 70 min | [05-kenseme-ontology.md](Lab5/05-kenseme-ontology.md) | `Labs/Lab5/Assets`: process document and generation instructions |
 
 Labs 1 to 4 use the same workspace and build on each other: each lab needs the result of the one before. In Labs 3 and 4 you run the notebooks as they are. You do not need to type any code.
 

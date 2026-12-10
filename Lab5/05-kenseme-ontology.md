@@ -252,6 +252,6 @@ An ontology is a shared, written map of your business: what things are, how they
 
 The step to take this week: pick one process you have already written down, and the five questions it should answer. You almost certainly have the data. What an agent is missing is the meaning.
 
-**Previous:** [Lab 4: Build the gold layer](../Lab4/04-build-gold-layer.md)
+**Previous:** [Lab 4: Build the gold layer](../Lab4/04-medallion-architecture.md)
 
 **Back to the workshop:** [README](../../README.md)

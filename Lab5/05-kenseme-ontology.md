@@ -244,7 +244,7 @@ You created several items in this lab. Remove them when you finish exploring, so
 
 1. Delete the data agent and the ontology item in the `Kenseme - AW Online Sales` folder. Fabric removes the ontology's eventhouse, KQL database, and graph with it.
 1. Delete the `AdventureWorksGold` and `AdventureWorksSilver` lakehouses if you no longer need them.
-1. Follow the cleanup steps in the [README](../../README.md) to remove the whole workspace.
+1. Follow the cleanup steps in the [README](../README.md) to remove the whole workspace.
 
 ## What you learned
 
